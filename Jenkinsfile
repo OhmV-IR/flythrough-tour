@@ -5,7 +5,7 @@
 // Unity 2021.3 notes:
 // - Linux64 can build with IL2CPP on the Linux agent if the linux-il2cpp module is
 //   installed. Win64 IL2CPP only builds on Windows, so the editor script uses Mono there.
-// - Agent image modules (UNITY_INSTALLS): 2021.3.45f2:4016570cf34f:windows-mono,webgl,linux-il2cpp
+// - Agent image modules (UNITY_INSTALLS): 2021.3.45f2:88f88f591b2e:windows-mono,webgl
 def buildDir(String target, String buildType) {
   def projectPrefix = (env.PROJECT_DIR == '.') ? '' : "${env.PROJECT_DIR}/"
   return "${projectPrefix}Builds/${target}/${buildType}"
